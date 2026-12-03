@@ -1,0 +1,2 @@
+source C:/esp/callsense-bot/task4/build/bootloader/gdbinit/symbols
+source C:/esp/callsense-bot/task4/build/bootloader/gdbinit/connect
