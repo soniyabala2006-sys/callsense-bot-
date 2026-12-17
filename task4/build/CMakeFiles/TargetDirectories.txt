@@ -1167,6 +1167,13 @@ C:/esp/callsense-bot/task4/build/esp-idf/ulp/CMakeFiles/list_install_components.
 C:/esp/callsense-bot/task4/build/esp-idf/ulp/CMakeFiles/install.dir
 C:/esp/callsense-bot/task4/build/esp-idf/ulp/CMakeFiles/install/local.dir
 C:/esp/callsense-bot/task4/build/esp-idf/ulp/CMakeFiles/install/strip.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/__idf_motor_control.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/edit_cache.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/rebuild_cache.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/list_install_components.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/install.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/install/local.dir
+C:/esp/callsense-bot/task4/build/esp-idf/motor_control/CMakeFiles/install/strip.dir
 C:/esp/callsense-bot/task4/build/esp-idf/main/CMakeFiles/__idf_main.dir
 C:/esp/callsense-bot/task4/build/esp-idf/main/CMakeFiles/edit_cache.dir
 C:/esp/callsense-bot/task4/build/esp-idf/main/CMakeFiles/rebuild_cache.dir

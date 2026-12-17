@@ -169,6 +169,7 @@
 		"C:/esp/callsense-bot/task4/build/esp-idf/rt/cmake_install.cmake",
 		"C:/esp/callsense-bot/task4/build/esp-idf/spiffs/cmake_install.cmake",
 		"C:/esp/callsense-bot/task4/build/esp-idf/ulp/cmake_install.cmake",
+		"C:/esp/callsense-bot/task4/build/esp-idf/motor_control/cmake_install.cmake",
 		"C:/esp/callsense-bot/task4/build/esp-idf/main/cmake_install.cmake"
 	],
 	"Parallel" : false
