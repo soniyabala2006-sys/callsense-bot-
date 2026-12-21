@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "task4",
-    "project_version":    "223e7ba-dirty",
+    "project_version":    "6699b86-dirty",
     "project_path":       "C:/esp/callsense-bot/task4",
     "idf_path":           "C:/ESP_IDF_Setup/v6.1.1/esp-idf",
     "build_dir":          "C:/esp/callsense-bot/task4/build",
