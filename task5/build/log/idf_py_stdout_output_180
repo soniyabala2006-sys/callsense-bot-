@@ -1,0 +1,239 @@
+Command: ninja all
+[1/89] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_ssd1306.c.obj
+[2/89] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i2c/esp_lcd_panel_io_i2c.c.obj
+[3/89] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_st7789.c.obj
+[4/89] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/spi/esp_lcd_panel_io_spi.c.obj
+[5/89] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i80/esp_lcd_panel_io_i2s.c.obj
+[6/89] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/proto-c/esp_local_ctrl.pb-c.c.obj
+[7/89] Linking C static library esp-idf\esp_stdio\libesp_stdio.a
+[8/89] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl.c.obj
+[9/89] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_handler.c.obj
+[10/89] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_transport_httpd.c.obj
+[11/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio.c.obj
+[12/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_rawflash.c.obj
+[13/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_bdl.c.obj
+[14/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_wl.c.obj
+[15/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ff.c.obj
+[16/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ffunicode.c.obj
+[17/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/port/freertos/ffsystem.c.obj
+[18/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_sdmmc.c.obj
+[19/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_sdmmc.c.obj
+[20/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat.c.obj
+[21/89] Linking C static library esp-idf\xtensa\libxtensa.a
+[22/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_spiflash.c.obj
+[23/89] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_bdl.c.obj
+[24/89] Building C object esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_access.c.obj
+[25/89] Building C object esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_apis.c.obj
+[26/89] Building C object esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_masks.c.obj
+[27/89] Building C object esp-idf/servo_control/CMakeFiles/__idf_servo_control.dir/servo_control.c.obj
+[28/89] Building C object esp-idf/rt/CMakeFiles/__idf_rt.dir/FreeRTOS_POSIX_mqueue.c.obj
+[29/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs_api.c.obj
+[30/89] Building C object esp-idf/rt/CMakeFiles/__idf_rt.dir/FreeRTOS_POSIX_utils.c.obj
+[31/89] Linking C static library esp-idf\esp_hal_sd\libesp_hal_sd.a
+[32/89] Linking C static library esp-idf\esp_driver_spi\libesp_driver_spi.a
+[33/89] Linking C static library esp-idf\esp_hal_ledc\libesp_hal_ledc.a
+[34/89] Linking C static library esp-idf\protobuf-c\libprotobuf-c.a
+[35/89] Linking C static library esp-idf\console\libconsole.a
+[36/89] Linking C static library esp-idf\unity\libunity.a
+[37/89] Linking C static library esp-idf\esp_hal_twai\libesp_hal_twai.a
+[38/89] Linking C static library esp-idf\esp_driver_i2c\libesp_driver_i2c.a
+[39/89] Linking C static library esp-idf\esp_hal_mcpwm\libesp_hal_mcpwm.a
+[40/89] Linking C static library esp-idf\esp_hal_pcnt\libesp_hal_pcnt.a
+[41/89] Linking C static library esp-idf\sdmmc\libsdmmc.a
+[42/89] Linking C static library esp-idf\esp_hal_rmt\libesp_hal_rmt.a
+[43/89] Linking C static library esp-idf\esp_driver_ledc\libesp_driver_ledc.a
+[44/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_cache.c.obj
+[45/89] Linking C static library esp-idf\esp_hal_emac\libesp_hal_emac.a
+[46/89] Linking C static library esp-idf\esp_hal_lcd\libesp_hal_lcd.a
+[47/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_check.c.obj
+[48/89] Linking C static library esp-idf\esp_https_server\libesp_https_server.a
+[49/89] Linking C static library esp-idf\protocomm\libprotocomm.a
+[50/89] Linking C static library esp-idf\wear_levelling\libwear_levelling.a
+[51/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_gc.c.obj
+[52/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_hydrogen.c.obj
+[53/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_nucleus.c.obj
+[54/89] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/esp_spiffs.c.obj
+[55/89] Linking C static library esp-idf\esp_driver_sd_intf\libesp_driver_sd_intf.a
+[56/89] Linking C static library esp-idf\esp_driver_sdspi\libesp_driver_sdspi.a
+[57/89] Linking C static library esp-idf\servo_control\libservo_control.a
+[58/89] Linking C static library esp-idf\esp_driver_gptimer\libesp_driver_gptimer.a
+[59/89] Linking C static library esp-idf\cmock\libcmock.a
+[60/89] Linking C static library esp-idf\driver\libdriver.a
+[61/89] Linking C static library esp-idf\esp_blockdev_util\libesp_blockdev_util.a
+[62/89] Linking C static library esp-idf\esp_driver_cam\libesp_driver_cam.a
+[63/89] Linking C static library esp-idf\esp_driver_dac\libesp_driver_dac.a
+[64/89] Linking C static library esp-idf\esp_driver_sdmmc\libesp_driver_sdmmc.a
+[65/89] Linking C static library esp-idf\esp_driver_mcpwm\libesp_driver_mcpwm.a
+[66/89] Linking C static library esp-idf\esp_driver_pcnt\libesp_driver_pcnt.a
+[67/89] Linking C static library esp-idf\esp_driver_rmt\libesp_driver_rmt.a
+[68/89] Linking C static library esp-idf\esp_driver_sdio\libesp_driver_sdio.a
+[69/89] Linking C static library esp-idf\esp_driver_sdm\libesp_driver_sdm.a
+[70/89] Linking C static library esp-idf\esp_driver_touch_sens\libesp_driver_touch_sens.a
+[71/89] Linking C static library esp-idf\esp_driver_twai\libesp_driver_twai.a
+[72/89] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/task5.c.obj
+FAILED: esp-idf/main/CMakeFiles/__idf_main.dir/task5.c.obj 
+ccache C:\Espressif\tools\xtensa-esp-elf\esp-15.2.0_20251204\xtensa-esp-elf\bin\xtensa-esp32-elf-gcc.exe -DESP_PLATFORM -DIDF_VER=\"v6.1.1\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -IC:/esp/callsense-bot/task5/build/config -IC:/esp/callsense-bot/task5/main -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_libc/platform_include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/config/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/config/include/freertos -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/config/xtensa/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/FreeRTOS-Kernel/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/freertos/esp_additions/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/include/soc -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/ldo/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/debug_probe/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/etm/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/mspi/mspi_timing_tuning/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/mspi/mspi_timing_tuning/tuning_scheme_impl/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/mspi/mspi_intr/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/mspi/esp_mspi_align/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/power_supply/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/modem/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/port/esp32/. -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hw_support/port/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/heap/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/heap/tlsf -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/log/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/soc/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/soc/esp32 -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/soc/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/soc/esp32/register -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/hal/platform_port/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/hal/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/hal/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_rom/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_rom/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_rom/esp32/include/esp32 -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_rom/esp32 -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_common/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_system/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_system/port/soc -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_system/port/include/private -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_stdio/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/xtensa/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/xtensa/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/xtensa/deprecated_include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_gpio/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_gpio/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_usb/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_pmu/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_pmu/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_regi2c/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_regi2c/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_uart/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_uart/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_ana_conv/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_ana_conv/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_dma/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_i2s/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/esp_hal_i2s/esp32/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/include/apps -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/lwip/src/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/port/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/port/freertos/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/port/esp32xx/include -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/port/esp32xx/include/arch -IC:/ESP_IDF_Setup/v6.1.1/esp-idf/components/lwip/port/esp32xx/include/sys -IC:/esp/callsense-bot/task5/components/servo_control/include @"C:/esp/callsense-bot/task5/build/toolchain/cflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap -fmacro-prefix-map=C:/esp/callsense-bot/task5=. -fmacro-prefix-map=C:/ESP_IDF_Setup/v6.1.1/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu23 -Wno-old-style-declaration -fzero-init-padding-bits=all -fno-malloc-dce -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/task5.c.obj -MF esp-idf\main\CMakeFiles\__idf_main.dir\task5.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/task5.c.obj -c C:/esp/callsense-bot/task5/main/task5.c
+C:/esp/callsense-bot/task5/main/task5.c: In function 'app_main':
+C:/esp/callsense-bot/task5/main/task5.c:11:20: error: implicit declaration of function 'pdMs_TO_TICKS'; did you mean 'pdMS_TO_TICKS'? [-Wimplicit-function-declaration]
+   11 |         vTaskDelay(pdMs_TO_TICKS(1000));
+      |                    ^~~~~~~~~~~~~
+      |                    pdMS_TO_TICKS
+[73/89] Linking C static library esp-idf\esp_eth\libesp_eth.a
+[74/89] Linking C static library esp-idf\esp_hid\libesp_hid.a
+[75/89] Linking C static library esp-idf\esp_lcd\libesp_lcd.a
+[76/89] Linking C static library esp-idf\esp_local_ctrl\libesp_local_ctrl.a
+[77/89] Linking C static library esp-idf\perfmon\libperfmon.a
+[78/89] Linking C static library esp-idf\rt\librt.a
+[79/89] Linking C static library esp-idf\fatfs\libfatfs.a
+[80/89] Linking C static library esp-idf\spiffs\libspiffs.a
+[81/89] Performing build step for 'bootloader'
+[1/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/util.c.obj
+[2/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_lock.c.obj
+[3/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj
+[4/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_timestamp.c.obj
+[5/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj
+[6/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/log_format_text.c.obj
+[7/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/log_print.c.obj
+[8/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj
+[9/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj
+[10/143] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/src/log.c.obj
+[11/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj
+[12/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj
+[13/143] Building ASM object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj
+[14/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_serial_output.c.obj
+[15/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj
+[16/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj
+[17/143] Building C object esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj
+[18/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj
+[19/143] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj
+[20/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj
+[21/143] Linking C static library esp-idf\log\liblog.a
+[22/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj
+[23/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj
+[24/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/mspi/esp_mspi_align/esp_mspi_align.c.obj
+[25/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj
+[26/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj
+[27/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj
+[28/143] Building C object esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj
+[29/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj
+[30/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj
+[31/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj
+[32/143] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj
+[33/143] Linking C static library esp-idf\esp_rom\libesp_rom.a
+[34/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj
+[35/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj
+[36/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj
+[37/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj
+[38/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj
+[39/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj
+[40/143] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj
+[41/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj
+[42/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj
+[43/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj
+[44/143] Linking C static library esp-idf\esp_common\libesp_common.a
+[45/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj
+[46/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj
+[47/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj
+[48/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj
+[49/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj
+[50/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj
+[51/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj
+[52/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj
+[53/143] Linking C static library esp-idf\esp_hw_support\libesp_hw_support.a
+[54/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj
+[55/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj
+[56/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_sha.c.obj
+[57/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_reset_common.c.obj
+[58/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj
+[59/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj
+[60/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj
+[61/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_soc.c.obj
+[62/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj
+[63/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj
+[64/143] Linking C static library esp-idf\esp_system\libesp_system.a
+[65/143] Building C object esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_lock.c.obj
+[66/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj
+[67/143] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_esp32.c.obj
+[68/143] Building C object esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp32/esp_crypto_clk.c.obj
+[69/143] Building C object esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_periph_clk.c.obj
+[70/143] Building C object esp-idf/esp_hal_security/CMakeFiles/__idf_esp_hal_security.dir/mpu_hal.c.obj
+[71/143] Building C object esp-idf/esp_hal_ana_conv/CMakeFiles/__idf_esp_hal_ana_conv.dir/esp32/adc_periph.c.obj
+[72/143] Building C object esp-idf/esp_hal_ana_conv/CMakeFiles/__idf_esp_hal_ana_conv.dir/adc_hal_common.c.obj
+[73/143] Building C object esp-idf/esp_hal_ana_conv/CMakeFiles/__idf_esp_hal_ana_conv.dir/adc_oneshot_hal.c.obj
+[74/143] Building C object esp-idf/esp_hal_ana_conv/CMakeFiles/__idf_esp_hal_ana_conv.dir/esp32/dac_periph.c.obj
+[75/143] Building C object esp-idf/esp_hal_ana_conv/CMakeFiles/__idf_esp_hal_ana_conv.dir/adc_hal.c.obj
+[76/143] Building C object esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/esp32/mwdt_periph.c.obj
+[77/143] Building C object esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/esp32/i2s_periph.c.obj
+[78/143] Linking C static library esp-idf\efuse\libefuse.a
+[79/143] Building C object esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/i2s_hal.c.obj
+[80/143] Building C object esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/timer_hal.c.obj
+[81/143] Building C object esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/esp32/timer_periph.c.obj
+[82/143] Building C object esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/wdt_hal_iram.c.obj
+[83/143] Building C object esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj
+[84/143] Building C object esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj
+[85/143] Building C object esp-idf/esp_hal_mspi/CMakeFiles/__idf_esp_hal_mspi.dir/esp32/mspi_periph.c.obj
+[86/143] Building C object esp-idf/esp_hal_gpspi/CMakeFiles/__idf_esp_hal_gpspi.dir/esp32/spi_periph.c.obj
+[87/143] Building C object esp-idf/esp_hal_clock/CMakeFiles/__idf_esp_hal_clock.dir/esp32/clk_tree_hal.c.obj
+[88/143] Building C object esp-idf/esp_hal_gpspi/CMakeFiles/__idf_esp_hal_gpspi.dir/spi_hal.c.obj
+[89/143] Linking C static library esp-idf\bootloader_support\libbootloader_support.a
+[90/143] Building C object esp-idf/esp_hal_gpspi/CMakeFiles/__idf_esp_hal_gpspi.dir/spi_slave_hal.c.obj
+[91/143] Building C object esp-idf/esp_hal_gpspi/CMakeFiles/__idf_esp_hal_gpspi.dir/spi_slave_hal_iram.c.obj
+[92/143] Building C object esp-idf/esp_hal_uart/CMakeFiles/__idf_esp_hal_uart.dir/uart_hal_iram.c.obj
+[93/143] Building C object esp-idf/esp_hal_gpspi/CMakeFiles/__idf_esp_hal_gpspi.dir/spi_hal_iram.c.obj
+[94/143] Building C object esp-idf/esp_hal_uart/CMakeFiles/__idf_esp_hal_uart.dir/esp32/uart_periph.c.obj
+[95/143] Building C object esp-idf/esp_hal_pmu/CMakeFiles/__idf_esp_hal_pmu.dir/brownout_hal.c.obj
+[96/143] Building C object esp-idf/esp_hal_uart/CMakeFiles/__idf_esp_hal_uart.dir/uart_hal.c.obj
+[97/143] Building C object esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj
+[98/143] Building C object esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/gpio_hal.c.obj
+[99/143] Building C object esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/rtc_io_periph.c.obj
+[100/143] Linking C static library esp-idf\esp_security\libesp_security.a
+[101/143] Building C object esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/sdm_hal.c.obj
+[102/143] Building C object esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/sdm_periph.c.obj
+[103/143] Building C object esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/rtc_io_hal.c.obj
+[104/143] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj
+[105/143] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj
+[106/143] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj
+[107/143] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj
+[108/143] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj
+[109/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj
+[110/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj
+[111/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/interrupts.c.obj
+[112/143] Linking C static library esp-idf\esp_hal_security\libesp_hal_security.a
+[113/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj
+[114/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj
+[115/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj
+[116/143] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/power_supply_periph.c.obj
+[117/143] Generating project_elf_src_esp32.c
+[118/143] Preprocessing linker script C:/ESP_IDF_Setup/v6.1.1/esp-idf/components/bootloader/subproject/main/ld/esp32/bootloader.memory.ld.in -> C:/esp/callsense-bot/task5/build/bootloader/ld/bootloader.memory.ld
+[119/143] Building C object esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj
+[120/143] Preprocessing linker script C:/ESP_IDF_Setup/v6.1.1/esp-idf/components/bootloader/subproject/main/ld/esp32/bootloader.sections.ld.in -> C:/esp/callsense-bot/task5/build/bootloader/ld/bootloader.sections.ld
+[121/143] Building C object esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj
+[122/143] Linking C static library esp-idf\esp_hal_ana_conv\libesp_hal_ana_conv.a
+[123/143] Building C object CMakeFiles/bootloader.elf.dir/project_elf_src_esp32.c.obj
+[124/143] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj
+[125/143] Linking C static library esp-idf\esp_hal_i2s\libesp_hal_i2s.a
+[126/143] Linking C static library esp-idf\esp_hal_wdt\libesp_hal_wdt.a
+[127/143] Linking C static library esp-idf\esp_hal_timg\libesp_hal_timg.a
+[128/143] Linking C static library esp-idf\micro-ecc\libmicro-ecc.a
+[129/143] Linking C static library esp-idf\esp_bootloader_format\libesp_bootloader_format.a
+[130/143] Linking C static library esp-idf\spi_flash\libspi_flash.a
+[131/143] Linking C static library esp-idf\esp_hal_mspi\libesp_hal_mspi.a
+[132/143] Linking C static library esp-idf\esp_hal_clock\libesp_hal_clock.a
+[133/143] Linking C static library esp-idf\esp_hal_gpspi\libesp_hal_gpspi.a
+[134/143] Linking C static library esp-idf\esp_hal_uart\libesp_hal_uart.a
+[135/143] Linking C static library esp-idf\esp_hal_pmu\libesp_hal_pmu.a
+[136/143] Linking C static library esp-idf\esp_hal_gpio\libesp_hal_gpio.a
+[137/143] Linking C static library esp-idf\hal\libhal.a
+[138/143] Linking C static library esp-idf\soc\libsoc.a
+[139/143] Linking C static library esp-idf\xtensa\libxtensa.a
+[140/143] Linking C static library esp-idf\main\libmain.a
+[141/143] Linking C executable bootloader.elf
+[142/143] Generating binary image from built executable
+esptool v5.7.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Generated C:/esp/callsense-bot/task5/build/bootloader/bootloader.bin
+[143/143] C:\windows\system32\cmd.exe /C "cd /D C:\esp\callsense-bot\task5\build\bootloader && C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:/ESP_IDF_Setup/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/esp/callsense-bot/task5/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6530 bytes. 0xad0 bytes (10%) free.
+ninja: build stopped: subcommand failed.
